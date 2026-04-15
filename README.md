@@ -6,6 +6,26 @@ El objetivo es delegar el trabajo pesado a modelos gratuitos o locales, reservan
 
 ---
 
+## Estructura de carpetas recomendada
+
+Mantén todo el entorno de Claude Code en **una sola carpeta raíz**. Facilita backups, restauraciones y que Claude tenga visibilidad de todo desde un único punto.
+
+```
+C:\Claude\              ← o D:\Claude\, donde prefieras
+├── claude-code-setup\  ← este repo (MCPs + config)
+├── Proyecto-A\
+│   └── .claude\
+│       └── CLAUDE.md   ← instrucciones específicas del proyecto A
+├── Proyecto-B\
+│   └── .claude\
+│       └── CLAUDE.md
+└── ...
+```
+
+Abre la carpeta raíz en Claude Code para tener visibilidad de todos los proyectos, o la carpeta de un proyecto concreto para contexto más acotado.
+
+---
+
 ## Quick Start
 
 ```powershell
