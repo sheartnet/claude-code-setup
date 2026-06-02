@@ -8,14 +8,14 @@ El objetivo es delegar el trabajo pesado a modelos gratuitos o locales, reservan
 
 ## Estructura de carpetas recomendada
 
-Mantén todo el entorno de Claude Code en **una sola carpeta raíz**. Facilita backups, restauraciones y que Claude tenga visibilidad de todo desde un único punto.
+Mantén todo el entorno de Claude Code en **una sola carpeta raíz**. Facilita backups, restauraciones y que Claude tenga visibilidad de todo desde un único punto. Lo recomendado es crearla dentro de **Documentos** (no en la raíz de `C:\`), así no se mezcla con archivos de sistema:
 
 ```
-C:\Claude\              ← o D:\Claude\, donde prefieras
-├── claude-code-setup\  ← este repo (MCPs + config)
+C:\Users\TU_USUARIO\Documents\Claude\   ← carpeta raíz del entorno (recomendado en Documentos)
+├── claude-code-setup\                    ← este repo (MCPs + config)
 ├── Proyecto-A\
 │   └── .claude\
-│       └── CLAUDE.md   ← instrucciones específicas del proyecto A
+│       └── CLAUDE.md                      ← instrucciones específicas del proyecto A
 ├── Proyecto-B\
 │   └── .claude\
 │       └── CLAUDE.md
@@ -29,8 +29,8 @@ Abre la carpeta raíz en Claude Code para tener visibilidad de todos los proyect
 ## Quick Start
 
 ```powershell
-git clone https://github.com/sheartnet/claude-code-setup C:\Claude\claude-code-setup
-cd C:\Claude\claude-code-setup
+git clone https://github.com/sheartnet/claude-code-setup "$env:USERPROFILE\Documents\Claude\claude-code-setup"
+cd "$env:USERPROFILE\Documents\Claude\claude-code-setup"
 .\setup.ps1
 ```
 
